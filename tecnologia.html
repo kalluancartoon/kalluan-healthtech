@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tecnologia, Propriedade Intelectual (INPI) e Benchmarks em Hardware Legado — Nephrodiag™ e Ikin-Expert™.">
+    <title>Tecnologia & PI | Kalluan Cartoon™</title>
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q5VED6JQ9G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-Q5VED6JQ9G');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#003366',
+                            secondary: '#666666',
+                            accent: '#1E4D2B',
+                            detail: '#40E0D0',
+                            dark: '#0f172a',
+                            cardDark: '#1e293b',
+                            orcid: '#A6CE39'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-brand-dark dark:text-gray-200 overflow-x-hidden">
+
+<!-- Menu Superior Fixo -->
+<nav class="sticky top-0 z-50 bg-white/95 dark:bg-brand-dark/95 backdrop-blur border-b border-gray-200 dark:border-gray-800 transition-colors" aria-label="Navegação Principal">
+    <div class="container mx-auto px-6 py-3 flex items-center justify-between">
+        <a href="index.html" class="flex items-center bg-white/95 px-3 py-1.5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 shrink-0 transition hover:opacity-95" aria-label="Kalluan Cartoon Início">
+            <img src="img/logo-header.png" alt="Kalluan Cartoon™" class="h-11 sm:h-12 md:h-14 w-auto object-contain">
+        </a>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-semibold">
+            <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Início</a>
+            <a href="tecnologia.html" class="text-brand-primary dark:text-brand-detail border-b-2 border-brand-primary dark:border-brand-detail pb-1">Tecnologia & PI</a>
+            <a href="publicacoes.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Imprensa & Ciência</a>
+            <a href="sobre.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Sobre & Contato</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button id="theme-toggle" class="p-2.5 rounded-full bg-gray-100 dark:bg-brand-cardDark text-brand-primary dark:text-yellow-400 border border-gray-200 dark:border-gray-700 hover:scale-105 transition" title="Alternar Tema" aria-label="Alternar Tema Claro/Escuro">
+                <i class="fas fa-moon dark:hidden"></i>
+                <i class="fas fa-sun hidden dark:block"></i>
+            </button>
+            <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-brand-primary dark:text-white border border-gray-200 dark:border-gray-700" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir Menu">
+                <i class="fas fa-bars text-lg"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-brand-cardDark border-t border-gray-200 dark:border-gray-700 px-6 py-4 space-y-3 text-sm font-semibold">
+        <a href="index.html" class="block text-gray-700 dark:text-gray-300">Início</a>
+        <a href="tecnologia.html" class="block text-brand-primary dark:text-brand-detail">Tecnologia & PI</a>
+        <a href="publicacoes.html" class="block text-gray-700 dark:text-gray-300">Imprensa & Ciência</a>
+        <a href="sobre.html" class="block text-gray-700 dark:text-gray-300">Sobre & Contato</a>
+    </div>
+</nav>
+
+<!-- Cabeçalho da Página -->
+<header class="py-16 bg-[#003366] text-white">
+    <div class="container mx-auto px-6">
+        <span class="text-[#40E0D0] font-bold tracking-widest uppercase text-xs">Engenharia & Propriedade Intelectual</span>
+        <h1 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Tecnologia, Registros INPI & Green IT</h1>
+        <p class="text-blue-100 max-w-2xl text-base md:text-lg font-light">
+            Arquitetura Open Core baseada em Inteligência Artificial Simbólica Explicável (XAI), validada sob testes contínuos de saturação e padrões de eficiência energética.
+        </p>
+    </div>
+</header>
+
+<!-- Tabela Consolidada de Ativos Registrados no INPI -->
+<section class="py-16 bg-white dark:bg-brand-dark border-b border-gray-200 dark:border-gray-800">
+    <div class="container mx-auto px-6">
+        <h2 class="text-2xl font-bold text-brand-primary dark:text-white mb-6">Ativos de Software Registrados no INPI</h2>
+        <div class="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-700 shadow">
+            <table class="w-full text-left border-collapse text-sm">
+                <thead class="bg-gray-100 dark:bg-brand-cardDark text-gray-700 dark:text-gray-200 uppercase text-xs">
+                <tr>
+                    <th class="p-4 border-b dark:border-gray-700">Ativo</th>
+                    <th class="p-4 border-b dark:border-gray-700">Registro INPI</th>
+                    <th class="p-4 border-b dark:border-gray-700">Modelo de Licença</th>
+                    <th class="p-4 border-b dark:border-gray-700">Núcleo Tecnológico</th>
+                </tr>
+                </thead>
+                <tbody class="divide-y divide-gray-200 dark:divide-gray-700 bg-white dark:bg-gray-900">
+                <tr>
+                    <td class="p-4 font-bold text-brand-primary dark:text-blue-400">Nephrodiag™</td>
+                    <td class="p-4 font-mono">BR 51 2026 000392-0</td>
+                    <td class="p-4">Software Proprietário</td>
+                    <td class="p-4">Sistema Especialista XAI ("Caixa Branca") para triagem presuntiva da Síndrome Nefrótica (Python / Experta).</td>
+                </tr>
+                <tr>
+                    <td class="p-4 font-bold text-purple-700 dark:text-purple-400">Ikin-Expert™</td>
+                    <td class="p-4 font-mono">BR 51 2026 000822-0</td>
+                    <td class="p-4">Open Source (PyPI / GitHub)</td>
+                    <td class="p-4">Motor de inferência simbólica determinístico (algoritmo Rete com Hash-Join e Pydantic V2).</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+<!-- Detalhamento Nephrodiag™ -->
+<section class="py-16 bg-gray-50 dark:bg-gray-900" id="nephrodiag">
+    <div class="container mx-auto px-6">
+        <div class="bg-[#003366] dark:bg-blue-950 rounded-3xl overflow-hidden shadow-2xl text-white border border-blue-800">
+            <div class="flex flex-col lg:flex-row">
+                <div class="p-8 md:p-10 lg:w-1/2 flex flex-col justify-center">
+                    <div class="flex flex-wrap items-center gap-2 mb-4">
+                        <span class="bg-[#40E0D0] text-[#003366] text-xs font-bold px-2.5 py-1 rounded">XAI (IA Explicável)</span>
+                        <span class="bg-blue-800 text-xs font-bold px-2.5 py-1 rounded">PYTHON</span>
+                        <span class="bg-blue-900 border border-blue-600 text-xs font-mono px-2.5 py-1 rounded">BR 51 2026 000392-0</span>
+                    </div>
+
+                    <div class="bg-white p-2.5 rounded-xl inline-block mb-6 self-start">
+                        <img src="img/Nephrodiag-padrao-logo.png" alt="Nephrodiag™ Logo Oficial" loading="lazy" class="h-16 w-auto object-contain">
+                    </div>
+
+                    <p class="text-blue-100 text-sm md:text-base leading-relaxed mb-4">
+                        Aplicação <em>desktop</em> (Linux e Windows) desenvolvida em <strong>Python</strong> para apoiar profissionais da Atenção Primária à Saúde (SUS) na triagem presuntiva da <strong>Síndrome Nefrótica</strong>.
+                    </p>
+                    <ul class="text-sm text-blue-100 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-[#40E0D0] mr-2"></i> <strong>IA Simbólica Explicável ("Caixa Branca"):</strong> apresenta justificativas claras para cada hipótese de triagem, garantindo transparência ao profissional de saúde.</li>
+                        <li><i class="fas fa-check text-[#40E0D0] mr-2"></i> <strong>Triagem Estruturada:</strong> questionário clínico objetivo voltado à identificação precoce de sinais sugestivos na atenção básica.</li>
+                        <li><i class="fas fa-check text-[#40E0D0] mr-2"></i> <strong>Operação Local Desktop:</strong> funciona diretamente em estações Windows e Linux das unidades de saúde, sem dependência de nuvem pesada.</li>
+                    </ul>
+                </div>
+
+                <div class="lg:w-1/2 bg-gray-900 flex items-center justify-center p-6">
+                    <img src="img/print-nephrodiag.png" alt="Interface do Sistema Especialista Nephrodiag™" loading="lazy" class="w-full h-auto rounded-xl shadow-lg">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Detalhamento & Benchmarks Ikin-Expert™ -->
+<section class="py-16 bg-white dark:bg-brand-dark border-t border-gray-200 dark:border-gray-800" id="ikin-expert">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+            <div>
+                <div class="flex flex-wrap items-center gap-2 mb-4">
+                    <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 text-xs font-bold px-2.5 py-1 rounded">Motor Simbólico Open-Source</span>
+                    <span class="font-mono text-xs bg-gray-100 dark:bg-gray-800 px-2.5 py-1 rounded">BR 51 2026 000822-0</span>
+                </div>
+                <img src="img/Ikin-expert-logo.png" alt="Ikin-Expert™ Logo Oficial" loading="lazy" class="h-16 object-contain bg-white p-2 rounded-xl border border-gray-200 mb-6">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-4">Ikin-Expert™ - Benchmarks em Hardware Legado</h2>
+                <p class="text-gray-600 dark:text-gray-300 text-sm md:text-base leading-relaxed mb-6">
+                    Biblioteca Python publicada no PyPI que implementa o <strong>algoritmo Rete otimizado com indexação Hash-Join</strong> e validação estrita de fatos via <strong>Pydantic V2</strong>. Submetida a teste contínuo de saturação para comprovar estabilidade e baixo consumo computacional.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a href="https://pypi.org/project/ikin-expert/" target="_blank" rel="noopener noreferrer" class="bg-purple-600 text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-purple-700 transition">
+                        <i class="fab fa-python mr-1"></i> PyPI Oficial
+                    </a>
+                    <a href="https://github.com/kalluancartoon" target="_blank" rel="noopener noreferrer" class="border border-gray-300 dark:border-gray-600 px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-gray-100 dark:hover:bg-gray-800 transition">
+                        <i class="fab fa-github mr-1"></i> Repositório GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div class="bg-purple-50 dark:bg-brand-cardDark p-6 rounded-xl border border-purple-200 dark:border-purple-800 text-center">
+                    <i class="fas fa-clock text-2xl text-purple-600 dark:text-purple-400 mb-2"></i>
+                    <div class="text-2xl font-bold text-gray-900 dark:text-white">20h18min</div>
+                    <p class="text-xs text-gray-600 dark:text-gray-400 mt-1">Execução contínua ininterrupta</p>
+                </div>
+                <div class="bg-purple-50 dark:bg-brand-cardDark p-6 rounded-xl border border-purple-200 dark:border-purple-800 text-center">
+                    <i class="fas fa-memory text-2xl text-purple-600 dark:text-purple-400 mb-2"></i>
+                    <div class="text-2xl font-bold text-gray-900 dark:text-white">4,5% RAM</div>
+                    <p class="text-xs text-gray-600 dark:text-gray-400 mt-1">Consumo médio em hardware legado</p>
+                </div>
+                <div class="bg-purple-50 dark:bg-brand-cardDark p-6 rounded-xl border border-purple-200 dark:border-purple-800 text-center">
+                    <i class="fas fa-project-diagram text-2xl text-purple-600 dark:text-purple-400 mb-2"></i>
+                    <div class="text-2xl font-bold text-gray-900 dark:text-white">250.000</div>
+                    <p class="text-xs text-gray-600 dark:text-gray-400 mt-1">Intersecções validadas via Hash-Join</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Pilares de Green Software -->
+<section class="py-16 bg-gray-50 dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800">
+    <div class="container mx-auto px-6">
+        <h2 class="text-2xl font-bold text-brand-primary dark:text-white mb-8 text-center">Pilares de Green Software Aplicados</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-t-4 border-brand-accent">
+                <h3 class="font-bold text-lg mb-2 text-brand-accent dark:text-green-400">1. Eficiência de Hardware</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">Execução fluida em computadores antigos de unidades básicas de saúde, prolongando a vida útil dos equipamentos e evitando descarte eletrônico.</p>
+            </div>
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-t-4 border-brand-accent">
+                <h3 class="font-bold text-lg mb-2 text-brand-accent dark:text-green-400">2. Eficiência Energética</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">Arquitetura estática leve sem servidores pesados ociosos, carregamento sob demanda (lazy loading) e scripts mínimos.</p>
+            </div>
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-t-4 border-brand-accent">
+                <h3 class="font-bold text-lg mb-2 text-brand-accent dark:text-green-400">3. Consciência de Carbono (SCI)</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300">Redução de tráfego de rede e ciclos de CPU por inferência determinística, alinhada às diretrizes da Green Software Foundation.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé Global Obrigatório (Sincronizado nas 4 Páginas) -->
+<footer class="bg-gray-900 text-white py-14 border-t border-gray-800">
+    <div class="container mx-auto px-6 text-center">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-8 mb-8">
+            <div class="bg-white/95 p-3 rounded-2xl shadow-lg inline-flex items-center justify-center">
+                <img src="img/logo-full-vertical.png" alt="Kalluan Cartoon™" loading="lazy" class="h-24 w-auto object-contain">
+            </div>
+
+            <a href="https://badges.greensoftware.foundation/awards/7433f46e-7a02-4a8b-8153-ca174ad38ff0" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-105 transition" title="Verificar Certificação Green Software Practitioner (GSF)">
+                <img src="img/green-software-practitioner-badge.png" alt="Certificação Verificável Green Software Practitioner" loading="lazy" class="h-24 w-auto object-contain rounded-2xl shadow-lg border border-gray-700">
+            </a>
+        </div>
+
+        <h2 class="text-xl font-bold text-white mb-1">Kalluan Cley Fiuza</h2>
+        <p class="text-base font-semibold text-[#40E0D0] tracking-wide mb-3">Kalluan Cartoon™</p>
+        <p class="text-gray-400 text-sm mb-8 max-w-xl mx-auto">
+            Pesquisa, Desenvolvimento e Governança em HealthTech, Inteligência Artificial Simbólica Explicável (XAI) & Green Software.
+        </p>
+
+        <div class="flex justify-center gap-7 mb-8 items-center flex-wrap">
+            <a href="https://www.linkedin.com/in/kalluan-c-fiuza-b5a17b221/" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-blue-400 transition transform hover:scale-110" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/kalluancartoon" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-white transition transform hover:scale-110" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#38BDF8] transition transform hover:scale-110 inline-flex items-center" title="Currículo Lattes (CNPq)">
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Currículo Lattes CNPq">
+                    <path d="M35.5 6C24.2 14.5 18 26.8 18 38.5C18 48.7 25.4 56 34.8 56C43.2 56 49.5 49.8 49.5 41.8C49.5 34.4 44.1 28.6 36.8 28.6C31.4 28.6 27.2 32.3 27.2 37.3C27.2 41.3 30.1 44.3 34 44.3C36.8 44.3 39 42.3 39 39.6C39 37.5 37.4 35.9 35.4 35.9C33.9 35.9 32.7 37 32.7 38.4C32.7 39.2 33.2 39.9 33.9 40.2C32.2 40.3 30.8 38.9 30.8 37C30.8 34.2 33.3 32 36.4 32C40.7 32 44 35.5 44 40.2C44 45.9 39.4 50.2 33.6 50.2C26.7 50.2 21.8 44.6 21.8 37.1C21.8 26.9 27.4 15.8 35.5 6Z" fill="currentColor"/>
+                    <path d="M27 11C17.8 18.8 13 28.9 13 38.8C13 49.5 20.6 57.5 30.6 58C22.4 55.6 17.2 48.2 17.2 38.8C17.2 28.9 21.4 19.2 27 11Z" fill="#38BDF8"/>
+                </svg>
+            </a>
+
+            <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-[#A6CE39] transition transform hover:scale-110" title="ORCID">
+                <i class="fab fa-orcid"></i>
+            </a>
+
+            <a href="https://pypi.org/project/ikin-expert/" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-purple-400 transition transform hover:scale-110" title="PyPI (Ikin-Expert™)">
+                <i class="fab fa-python"></i>
+            </a>
+
+            <a href="mailto:fiuza@kalluancartoon.com.br" class="text-2xl text-gray-400 hover:text-red-400 transition transform hover:scale-110" title="E-mail Institucional">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+
+        <div class="text-xs text-gray-400 border-t border-gray-800 pt-6 space-y-2">
+            <p>Softwares Registrados no INPI: <strong>Nephrodiag™ (BR 51 2026 000392-0)</strong> e <strong>Ikin-Expert™ (BR 51 2026 000822-0)</strong>.</p>
+            <p>Portal estruturado em conformidade com <strong>ISO/IEC 25010</strong>, <strong>COBIT 2019</strong>, <strong>LGPD (Lei nº 13.709/2018)</strong> e <strong>Green Software Foundation</strong>.</p>
+            <p class="text-gray-500 pt-2">&copy; <span id="current-year">2026</span> Kalluan Cartoon™. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

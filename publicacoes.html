@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Produção Científica, Congressos e Artigos na Imprensa — Kalluan Cley Fiuza | Kalluan Cartoon™.">
+    <title>Imprensa & Ciência | Kalluan Cartoon™</title>
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q5VED6JQ9G"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-Q5VED6JQ9G');
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#003366',
+                            secondary: '#666666',
+                            accent: '#1E4D2B',
+                            detail: '#40E0D0',
+                            dark: '#0f172a',
+                            cardDark: '#1e293b',
+                            orcid: '#A6CE39'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-gray-50 text-gray-800 dark:bg-brand-dark dark:text-gray-200 overflow-x-hidden">
+
+<!-- Menu Superior Fixo -->
+<nav class="sticky top-0 z-50 bg-white/95 dark:bg-brand-dark/95 backdrop-blur border-b border-gray-200 dark:border-gray-800 transition-colors" aria-label="Navegação Principal">
+    <div class="container mx-auto px-6 py-3 flex items-center justify-between">
+        <a href="index.html" class="flex items-center bg-white/95 px-3 py-1.5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 shrink-0 transition hover:opacity-95" aria-label="Kalluan Cartoon Início">
+            <img src="img/logo-header.png" alt="Kalluan Cartoon™" class="h-11 sm:h-12 md:h-14 w-auto object-contain">
+        </a>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-semibold">
+            <a href="index.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Início</a>
+            <a href="tecnologia.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Tecnologia & PI</a>
+            <a href="publicacoes.html" class="text-brand-primary dark:text-brand-detail border-b-2 border-brand-primary dark:border-brand-detail pb-1">Imprensa & Ciência</a>
+            <a href="sobre.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Sobre & Contato</a>
+        </div>
+
+        <div class="flex items-center gap-3">
+            <button id="theme-toggle" class="p-2.5 rounded-full bg-gray-100 dark:bg-brand-cardDark text-brand-primary dark:text-yellow-400 border border-gray-200 dark:border-gray-700 hover:scale-105 transition" title="Alternar Tema" aria-label="Alternar Tema Claro/Escuro">
+                <i class="fas fa-moon dark:hidden"></i>
+                <i class="fas fa-sun hidden dark:block"></i>
+            </button>
+            <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-brand-primary dark:text-white border border-gray-200 dark:border-gray-700" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir Menu">
+                <i class="fas fa-bars text-lg"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-brand-cardDark border-t border-gray-200 dark:border-gray-700 px-6 py-4 space-y-3 text-sm font-semibold">
+        <a href="index.html" class="block text-gray-700 dark:text-gray-300">Início</a>
+        <a href="tecnologia.html" class="block text-gray-700 dark:text-gray-300">Tecnologia & PI</a>
+        <a href="publicacoes.html" class="block text-brand-primary dark:text-brand-detail">Imprensa & Ciência</a>
+        <a href="sobre.html" class="block text-gray-700 dark:text-gray-300">Sobre & Contato</a>
+    </div>
+</nav>
+
+<!-- Cabeçalho da Página -->
+<header class="py-16 bg-[#003366] text-white">
+    <div class="container mx-auto px-6">
+        <span class="text-[#40E0D0] font-bold tracking-widest uppercase text-xs">Divulgação Científica & Imprensa</span>
+        <h1 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Produção Científica & Na Mídia</h1>
+        <p class="text-blue-100 max-w-2xl text-base md:text-lg font-light">
+            Comunicações científicas apresentadas em congressos nacionais, indexação sincronizada com ORCID/Lattes e artigos de opinião na imprensa.
+        </p>
+    </div>
+</header>
+
+<!-- Produção Científica -->
+<section class="py-16 bg-white dark:bg-brand-dark border-b border-gray-200 dark:border-gray-800">
+    <div class="container mx-auto px-6 max-w-4xl">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-8">
+            <div>
+                <h2 class="text-2xl font-bold text-brand-primary dark:text-white">Produção Científica (Congressos & Anais)</h2>
+                <p class="text-sm text-gray-500 dark:text-gray-400">Sincronizado com ORCID (0009-0005-2693-6477) e Plataforma Lattes</p>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" rel="noopener noreferrer" class="bg-[#295595] text-white px-4 py-2 rounded-lg text-xs font-bold flex items-center gap-2 hover:opacity-90 transition">
+                    <svg width="16" height="16" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M35.5 6C24.2 14.5 18 26.8 18 38.5C18 48.7 25.4 56 34.8 56C43.2 56 49.5 49.8 49.5 41.8C49.5 34.4 44.1 28.6 36.8 28.6C31.4 28.6 27.2 32.3 27.2 37.3C27.2 41.3 30.1 44.3 34 44.3C36.8 44.3 39 42.3 39 39.6C39 37.5 37.4 35.9 35.4 35.9C33.9 35.9 32.7 37 32.7 38.4C32.7 39.2 33.2 39.9 33.9 40.2C32.2 40.3 30.8 38.9 30.8 37C30.8 34.2 33.3 32 36.4 32C40.7 32 44 35.5 44 40.2C44 45.9 39.4 50.2 33.6 50.2C26.7 50.2 21.8 44.6 21.8 37.1C21.8 26.9 27.4 15.8 35.5 6Z" fill="#FFFFFF"/>
+                        <path d="M27 11C17.8 18.8 13 28.9 13 38.8C13 49.5 20.6 57.5 30.6 58C22.4 55.6 17.2 48.2 17.2 38.8C17.2 28.9 21.4 19.2 27 11Z" fill="#7DD3FC"/>
+                    </svg>
+                    Lattes CNPq
+                </a>
+                <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" rel="noopener noreferrer" class="bg-brand-orcid text-white px-4 py-2 rounded-lg text-xs font-bold flex items-center gap-1.5 hover:opacity-90 transition">
+                    <i class="fab fa-orcid"></i> ORCID
+                </a>
+            </div>
+        </div>
+
+        <div class="space-y-6">
+            <!-- VI CONBRASP (Publicado com DOI Oficial) -->
+            <article class="bg-gray-50 dark:bg-brand-cardDark p-8 rounded-xl shadow-md border-l-4 border-[#003366] dark:border-blue-400">
+                <div class="flex flex-wrap items-center gap-2 mb-3">
+                    <span class="bg-blue-100 dark:bg-blue-900/40 text-[#003366] dark:text-blue-300 text-xs font-bold px-2.5 py-1 rounded">VI CONBRASP • 2026</span>
+                    <span class="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold px-2.5 py-1 rounded">Resumo Simples Publicado</span>
+                    <a href="https://doi.org/10.51161/vi-conbrasp/95724" target="_blank" rel="noopener noreferrer" class="bg-teal-100 dark:bg-teal-900/40 text-teal-800 dark:text-brand-detail text-xs font-mono font-bold px-2.5 py-1 rounded border border-teal-200 dark:border-teal-800 hover:opacity-90 transition">
+                        DOI: 10.51161/vi-conbrasp/95724 <i class="fas fa-external-link-alt ml-1"></i>
+                    </a>
+                </div>
+
+                <h3 class="text-xl font-bold text-brand-primary dark:text-white mb-2">
+                    Desenvolvimento de um Sistema Especialista para Apoio à Triagem Presuntiva da Síndrome Nefrótica
+                </h3>
+
+                <p class="text-xs font-semibold text-gray-500 dark:text-gray-400 mb-1">
+                    Autores: Kalluan Cley Fiuza; José Antônio Dias de Carvalho; Renata de Cassia Zen; Rita de Cassia Gomes
+                </p>
+                <p class="text-xs text-gray-500 dark:text-gray-400 mb-3">
+                    Publicado nos anais do VI Congresso Brasileiro de Saúde Pública — <em>Revista Multidisciplinar em Saúde</em> (ISSN: 2675-8008), Vol. 7, n. 3, 2026.
+                </p>
+
+                <p class="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
+                    Resumo simples que descreve o desenvolvimento e a avaliação inicial do protótipo <strong>Nephrodiag™</strong> como ferramenta de apoio à triagem presuntiva da Síndrome Nefrótica na Atenção Primária à Saúde, com rastreabilidade das inferências.
+                </p>
+            </article>
+
+            <!-- Alinhamento Científico (Regra 5 - Rigor Factual e Ético) -->
+            <div class="bg-blue-50/70 dark:bg-blue-950/30 p-6 rounded-xl border border-blue-200 dark:border-blue-800 text-sm text-gray-700 dark:text-gray-300">
+                <p class="font-semibold text-brand-primary dark:text-blue-300 mb-1">
+                    <i class="fas fa-flask mr-2"></i> Validação Clínica & Cooperação Científica
+                </p>
+                <p>
+                    Pesquisa clínica e metodológica conduzida sob certificação ética <strong>CITI Program (2026–2029)</strong>, atualmente em fase de alinhamento com pesquisadores do <strong>HCFMUSP</strong> para validação clínica e científica.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Seção Na Mídia (Artigos de Opinião) -->
+<section class="py-16 bg-gray-50 dark:bg-gray-900" id="na-midia">
+    <div class="container mx-auto px-6 max-w-4xl">
+        <h2 class="text-2xl font-bold text-brand-primary dark:text-white mb-2">Na Mídia & Artigos de Opinião</h2>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mb-8">Publicações em jornais regionais e portais especializados em tecnologia e saúde pública.</p>
+
+        <div class="space-y-4">
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl border border-dashed border-gray-300 dark:border-gray-700 text-center text-sm text-gray-500 dark:text-gray-400">
+                Espaço institucional preparado para indexação de artigos externos publicados na imprensa.
+            </div>
+
+            <!-- BLOCO HTML PADRÃO PARA INCLUSÃO DE NOVO ARTIGO DE IMPRENSA (SOP Seção 8.3):
+            <article class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-l-4 border-brand-detail hover-lift">
+                <div class="flex items-center justify-between text-xs text-gray-500 dark:text-gray-400 mb-2">
+                    <span class="font-bold uppercase text-brand-primary dark:text-brand-detail">NOME DO VEÍCULO</span>
+                    <time datetime="2026-12-10">10/12/2026</time>
+                </div>
+                <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">Título Exato da Matéria ou Artigo</h3>
+                <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Resumo objetivo em até 2 linhas sobre o tema abordado.</p>
+                <a href="https://URL-EXTERNA-DO-ARTIGO" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-brand-primary dark:text-brand-detail hover:underline">
+                    Ler matéria completa <i class="fas fa-external-link-alt ml-1"></i>
+                </a>
+            </article>
+            -->
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé Global Obrigatório (Sincronizado nas 4 Páginas) -->
+<footer class="bg-gray-900 text-white py-14 border-t border-gray-800">
+    <div class="container mx-auto px-6 text-center">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-8 mb-8">
+            <div class="bg-white/95 p-3 rounded-2xl shadow-lg inline-flex items-center justify-center">
+                <img src="img/logo-full-vertical.png" alt="Kalluan Cartoon™" loading="lazy" class="h-24 w-auto object-contain">
+            </div>
+
+            <a href="https://badges.greensoftware.foundation/awards/7433f46e-7a02-4a8b-8153-ca174ad38ff0" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-105 transition" title="Verificar Certificação Green Software Practitioner (GSF)">
+                <img src="img/green-software-practitioner-badge.png" alt="Certificação Verificável Green Software Practitioner" loading="lazy" class="h-24 w-auto object-contain rounded-2xl shadow-lg border border-gray-700">
+            </a>
+        </div>
+
+        <h2 class="text-xl font-bold text-white mb-1">Kalluan Cley Fiuza</h2>
+        <p class="text-base font-semibold text-[#40E0D0] tracking-wide mb-3">Kalluan Cartoon™</p>
+        <p class="text-gray-400 text-sm mb-8 max-w-xl mx-auto">
+            Pesquisa, Desenvolvimento e Governança em HealthTech, Inteligência Artificial Simbólica Explicável (XAI) & Green Software.
+        </p>
+
+        <div class="flex justify-center gap-7 mb-8 items-center flex-wrap">
+            <a href="https://www.linkedin.com/in/kalluan-c-fiuza-b5a17b221/" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-blue-400 transition transform hover:scale-110" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/kalluancartoon" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-white transition transform hover:scale-110" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#38BDF8] transition transform hover:scale-110 inline-flex items-center" title="Currículo Lattes (CNPq)">
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Currículo Lattes CNPq">
+                    <path d="M35.5 6C24.2 14.5 18 26.8 18 38.5C18 48.7 25.4 56 34.8 56C43.2 56 49.5 49.8 49.5 41.8C49.5 34.4 44.1 28.6 36.8 28.6C31.4 28.6 27.2 32.3 27.2 37.3C27.2 41.3 30.1 44.3 34 44.3C36.8 44.3 39 42.3 39 39.6C39 37.5 37.4 35.9 35.4 35.9C33.9 35.9 32.7 37 32.7 38.4C32.7 39.2 33.2 39.9 33.9 40.2C32.2 40.3 30.8 38.9 30.8 37C30.8 34.2 33.3 32 36.4 32C40.7 32 44 35.5 44 40.2C44 45.9 39.4 50.2 33.6 50.2C26.7 50.2 21.8 44.6 21.8 37.1C21.8 26.9 27.4 15.8 35.5 6Z" fill="currentColor"/>
+                    <path d="M27 11C17.8 18.8 13 28.9 13 38.8C13 49.5 20.6 57.5 30.6 58C22.4 55.6 17.2 48.2 17.2 38.8C17.2 28.9 21.4 19.2 27 11Z" fill="#38BDF8"/>
+                </svg>
+            </a>
+
+            <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-[#A6CE39] transition transform hover:scale-110" title="ORCID">
+                <i class="fab fa-orcid"></i>
+            </a>
+
+            <a href="https://pypi.org/project/ikin-expert/" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-purple-400 transition transform hover:scale-110" title="PyPI (Ikin-Expert™)">
+                <i class="fab fa-python"></i>
+            </a>
+
+            <a href="mailto:fiuza@kalluancartoon.com.br" class="text-2xl text-gray-400 hover:text-red-400 transition transform hover:scale-110" title="E-mail Institucional">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+
+        <div class="text-xs text-gray-400 border-t border-gray-800 pt-6 space-y-2">
+            <p>Softwares Registrados no INPI: <strong>Nephrodiag™ (BR 51 2026 000392-0)</strong> e <strong>Ikin-Expert™ (BR 51 2026 000822-0)</strong>.</p>
+            <p>Portal estruturado em conformidade com <strong>ISO/IEC 25010</strong>, <strong>COBIT 2019</strong>, <strong>LGPD (Lei nº 13.709/2018)</strong> e <strong>Green Software Foundation</strong>.</p>
+            <p class="text-gray-500 pt-2">&copy; <span id="current-year">2026</span> Kalluan Cartoon™. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio de Kalluan Fiuza - Founder, Healthtech Developer e Pesquisador Científico.">
-    <title>Kalluan C. Fiuza | Founder & Healthtech Developer</title>
-    
+    <meta name="description" content="Kalluan Cartoon™ — Pesquisa, Desenvolvimento e Governança em HealthTech, Inteligência Artificial Simbólica Explicável (XAI) e Green Software.">
+    <title>Kalluan Cartoon™ | IA Simbólica Explicável (XAI) & HealthTech</title>
+
     <link rel="icon" type="image/png" href="img/favicon.png">
 
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q5VED6JQ9G"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-Q5VED6JQ9G');
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-Q5VED6JQ9G');
     </script>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -24,13 +24,13 @@
                 extend: {
                     colors: {
                         brand: {
-                            primary: '#003366',   /* Azul Profundo */
-                            secondary: '#666666', /* Cinza Técnico */
-                            accent: '#1E4D2B',    /* Verde Floresta */
-                            detail: '#40E0D0',    /* Turquesa */
-                            dark: '#0f172a',      /* Fundo Dark Mode */
-                            cardDark: '#1e293b',  /* Card Dark */
-                            orcid: '#A6CE39'      /* Verde Oficial ORCID */
+                            primary: '#003366',
+                            secondary: '#666666',
+                            accent: '#1E4D2B',
+                            detail: '#40E0D0',
+                            dark: '#0f172a',
+                            cardDark: '#1e293b',
+                            orcid: '#A6CE39'
                         }
                     },
                     fontFamily: {
@@ -40,493 +40,288 @@
             }
         }
     </script>
-    
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-    
-    <style>
-        body { font-family: 'Poppins', sans-serif; transition: background-color 0.3s, color 0.3s; }
-        html { scroll-behavior: smooth; }
-        .hover-lift { transition: transform 0.3s ease; }
-        .hover-lift:hover { transform: translateY(-5px); }
-        .dark .invert-logo { filter: brightness(0) invert(1); }
-        
-        /* Estilo para Tooltips */
-        .tooltip-trigger { cursor: help; border-bottom: 1px dotted #ccc; }
-        
-        /* Animação suave para os badges */
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        .animate-fade-in-up { animation: fadeInUp 0.5s ease-out forwards; }
-    </style>
+    <link rel="stylesheet" href="css/custom.css">
 </head>
-<body class="bg-gray-50 text-gray-800 dark:bg-brand-dark dark:text-gray-200">
+<body class="bg-gray-50 text-gray-800 dark:bg-brand-dark dark:text-gray-200 overflow-x-hidden">
 
-    <button id="theme-toggle" class="fixed top-5 right-5 z-50 p-3 rounded-full bg-white dark:bg-brand-cardDark text-brand-primary dark:text-yellow-400 shadow-lg border border-gray-200 dark:border-gray-700 hover:scale-110 transition" title="Alternar Tema">
-        <i class="fas fa-moon dark:hidden"></i>
-        <i class="fas fa-sun hidden dark:block"></i>
-    </button>
+<!-- Menu Superior Fixo (Sem sobreposição em 375px/768px/1280px e legível no Dark Mode) -->
+<nav class="sticky top-0 z-50 bg-white/95 dark:bg-brand-dark/95 backdrop-blur border-b border-gray-200 dark:border-gray-800 transition-colors" aria-label="Navegação Principal">
+    <div class="container mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
+        <a href="index.html" class="flex items-center bg-white/95 px-3 py-1.5 rounded-xl shadow-sm border border-gray-100 dark:border-gray-700 shrink-0 transition hover:opacity-95" aria-label="Kalluan Cartoon Início">
+            <img src="img/logo-header.png" alt="Kalluan Cartoon™" class="h-11 sm:h-12 md:h-14 w-auto object-contain">
+        </a>
 
-    <header class="min-h-screen flex items-center justify-center bg-white dark:bg-brand-dark relative overflow-hidden transition-colors">
-        
-        <div class="absolute top-6 left-6 z-20">
-            <img src="img/logo-header.png" alt="Kalluan Cartoon" class="h-16 object-contain md:h-20 dark:invert-logo transition">
+        <div class="hidden md:flex items-center gap-5 lg:gap-8 text-xs lg:text-sm font-semibold">
+            <a href="index.html" class="text-brand-primary dark:text-brand-detail border-b-2 border-brand-primary dark:border-brand-detail pb-1">Início</a>
+            <a href="tecnologia.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Tecnologia & PI</a>
+            <a href="publicacoes.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Imprensa & Ciência</a>
+            <a href="sobre.html" class="text-gray-600 dark:text-gray-300 hover:text-brand-primary dark:hover:text-brand-detail transition">Sobre & Contato</a>
         </div>
 
-        <div class="container mx-auto px-6 flex flex-col-reverse md:flex-row items-center z-10">
-            
-            <div class="w-full md:w-1/2 text-center md:text-left pt-24 md:pt-0">
-                <div class="inline-block bg-blue-100 dark:bg-blue-900/30 text-[#003366] dark:text-blue-300 py-2 px-4 rounded-full text-sm font-bold mb-6 border border-blue-200 dark:border-blue-800 shadow-sm">
-                    <i class="fas fa-trophy text-yellow-500 mr-2"></i> Melhor TCC de Sistemas de Informação 2025
-                </div>
-                
-                <h2 class="text-xl md:text-2xl text-gray-600 dark:text-gray-400 mb-6 font-light">
-                    Founder, HealthTech Developer & Pesquisador Científico
-                </h2>
-                
-                <p class="text-gray-500 dark:text-gray-300 mb-6 text-lg max-w-lg mx-auto md:mx-0">
-                    Transformando a saúde através da tecnologia. Especialista em <strong>Sistemas Desktop</strong>, Python e inovação hospitalar.
-                </p>
-
-                <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-8 animate-fade-in-up">
-                    
-                    <div class="group relative flex items-center gap-2 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 px-3 py-1.5 rounded-full transition hover:scale-105 cursor-help">
-                        <i class="fas fa-certificate text-green-600 dark:text-green-400"></i>
-                        <span class="text-xs font-bold text-green-800 dark:text-green-300">Software Registrado (INPI)</span>
-                        <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 bg-gray-900 text-white text-xs rounded p-2 opacity-0 group-hover:opacity-100 transition pointer-events-none text-center shadow-xl z-50">
-                            Processo: BR 51 2026 000392-0<br><span class="text-gray-400">Nephrodiag</span>
-                        </div>
-                    </div>
-
-                    <div class="group relative flex items-center gap-2 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-800 px-3 py-1.5 rounded-full transition hover:scale-105 cursor-help">
-                        <i class="fas fa-code text-purple-600 dark:text-purple-400"></i>
-                        <span class="text-xs font-bold text-purple-800 dark:text-purple-300">Biblioteca Registrada (INPI)</span>
-                        <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 bg-gray-900 text-white text-xs rounded p-2 opacity-0 group-hover:opacity-100 transition pointer-events-none text-center shadow-xl z-50">
-                            Processo: 512026000822-0<br><span class="text-gray-400">Ikin-Expert</span>
-                        </div>
-                    </div>
-
-                    <div class="group relative flex items-center gap-2 bg-blue-50 dark:bg-blue-900/20 border border-blue-200 dark:border-blue-800 px-3 py-1.5 rounded-full transition hover:scale-105 cursor-help">
-                        <i class="fas fa-shield-alt text-blue-600 dark:text-blue-400"></i>
-                        <span class="text-xs font-bold text-blue-800 dark:text-blue-300">Marca Protegida (™)</span>
-                        <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-48 bg-gray-900 text-white text-xs rounded p-2 opacity-0 group-hover:opacity-100 transition pointer-events-none text-center shadow-xl z-50">
-                            Processo: 942557859<br><span class="text-gray-400">Kalluan Cartoon</span>
-                        </div>
-                        
-                    </div>
-                </div>
-                
-                <div class="flex flex-col md:flex-row items-center gap-4 justify-center md:justify-start flex-wrap">
-                    <a href="#projetos" class="bg-[#003366] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#002244] transition shadow-lg text-center border border-[#003366] dark:border-blue-400">
-                        Ver Projetos
-                    </a>
-                    
-                    <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" class="bg-[#295595] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#1a3a6e] transition shadow-lg flex items-center justify-center gap-2 border border-[#295595]">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2ZM16 18H8V16H16V18ZM16 14H8V12H16V14ZM13 9V3.5L18.5 9H13Z" fill="white"/>
-                        </svg>
-                        Lattes
-                    </a>
-
-                    <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" class="bg-brand-orcid text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition shadow-lg flex items-center justify-center gap-2 border border-brand-orcid" title="ORCID">
-                        <i class="fab fa-orcid text-xl"></i> ORCID
-                    </a>
-                    
-                    <a href="https://www.linkedin.com/in/kalluan-c-fiuza-b5a17b221/" target="_blank" class="text-[#003366] dark:text-white text-4xl hover:scale-110 transition ml-2">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                </div>
-
-            </div>
-            
-            <div class="w-full md:w-1/2 mb-12 md:mb-0 relative flex justify-center">
-                <div class="absolute inset-0 bg-gradient-to-tr from-blue-200 to-green-200 rounded-full blur-3xl opacity-30 animate-pulse"></div>
-                <img src="img/perfil-trofeu.jpg" alt="Kalluan Fiuza Premiado" class="relative z-10 rounded-2xl shadow-2xl w-4/5 md:w-3/4 border-4 border-white dark:border-gray-700 transform hover:scale-105 transition duration-500 object-cover">
-            </div>
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+            <button id="theme-toggle" class="p-2.5 rounded-full bg-gray-100 dark:bg-brand-cardDark text-brand-primary dark:text-yellow-400 border border-gray-200 dark:border-gray-700 hover:scale-105 transition" title="Alternar Tema" aria-label="Alternar Tema Claro/Escuro">
+                <i class="fas fa-moon dark:hidden"></i>
+                <i class="fas fa-sun hidden dark:block"></i>
+            </button>
+            <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded-lg text-brand-primary dark:text-white border border-gray-200 dark:border-gray-700" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir Menu">
+                <i class="fas fa-bars text-lg"></i>
+            </button>
         </div>
-    </header>
+    </div>
 
-    <section class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors" id="sobre">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <h3 class="text-3xl font-bold text-gray-800 dark:text-white">Minha Jornada</h3>
-                <div class="w-16 h-1 bg-[#003366] dark:bg-brand-detail mx-auto mt-2 rounded"></div>
-            </div>
-            
-            <div class="flex flex-col md:flex-row gap-12 items-center">
-                <div class="w-full md:w-1/2">
-                    <div class="rounded-xl overflow-hidden shadow-2xl border-4 border-white dark:border-gray-700 bg-black aspect-video relative hover-lift">
-                        <iframe class="w-full h-full" 
-                                src="https://www.youtube.com/embed/V34Ef9st1j8" 
-                                title="Apresentação NephroDiag" frameborder="0" 
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
-                        </iframe>
-                    </div>
-                </div>
-                
-                <div class="w-full md:w-1/2 space-y-6">
-                    <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
-                        Minha paixão pela tecnologia na saúde nasceu de uma experiência pessoal. Após enfrentar a <strong>Síndrome Nefrótica</strong>, decidi usar a programação para facilitar o diagnóstico de doenças complexas.
-                    </p>
-                    
-                    <p class="text-lg text-gray-700 dark:text-gray-300 leading-relaxed font-medium">
-                        Fundador da Kalluan Cartoon e Pesquisador em Machine Learning. Foco no desenvolvimento de technologies proprietárias para o SUS, com validação acadêmica e registro governamental.
-                    </p>
-                    
-                    <div class="grid grid-cols-2 gap-4 mt-6">
-                        <div class="bg-white dark:bg-brand-cardDark p-4 rounded-lg shadow border-l-4 border-[#003366]">
-                            <h4 class="font-bold text-xl text-[#003366] dark:text-blue-400">1º Lugar</h4>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Melhor TCC de SI 2025</p>
-                        </div>
-                        <div class="bg-white dark:bg-brand-cardDark p-4 rounded-lg shadow border-l-4 border-[#1E4D2B]">
-                            <h4 class="font-bold text-xl text-[#1E4D2B] dark:text-green-400">NephroIA</h4>
-                            <p class="text-sm text-gray-600 dark:text-gray-400">Futuro Projeto SaaS</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-brand-cardDark border-t border-gray-200 dark:border-gray-700 px-6 py-4 space-y-3 text-sm font-semibold">
+        <a href="index.html" class="block text-brand-primary dark:text-brand-detail">Início</a>
+        <a href="tecnologia.html" class="block text-gray-700 dark:text-gray-300">Tecnologia & PI</a>
+        <a href="publicacoes.html" class="block text-gray-700 dark:text-gray-300">Imprensa & Ciência</a>
+        <a href="sobre.html" class="block text-gray-700 dark:text-gray-300">Sobre & Contato</a>
+    </div>
+</nav>
 
-    <section class="py-20 bg-white dark:bg-brand-dark transition-colors border-t border-gray-100 dark:border-gray-800" id="reconhecimento">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <h3 class="text-3xl font-bold text-gray-800 dark:text-white">Reconhecimento</h3>
-                <div class="w-16 h-1 bg-brand-accent mx-auto mt-2 rounded"></div> 
+<!-- Hero Section -->
+<header class="py-12 md:py-20 bg-white dark:bg-brand-dark relative overflow-hidden transition-colors">
+    <div class="container mx-auto px-6 flex flex-col-reverse md:flex-row items-center gap-10 lg:gap-12 z-10">
+        <div class="w-full md:w-1/2 text-center md:text-left">
+            <div class="inline-block bg-blue-100 dark:bg-blue-900/30 text-[#003366] dark:text-blue-300 py-2 px-4 rounded-full text-xs md:text-sm font-bold mb-6 border border-blue-200 dark:border-blue-800 shadow-sm">
+                <i class="fas fa-trophy text-yellow-500 mr-2"></i> 1º Lugar • Melhor TCC de Sistemas de Informação 2025
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                
-                <div class="bg-gray-50 dark:bg-brand-cardDark rounded-xl border-l-8 border-brand-accent shadow-md hover:shadow-xl transition hover:-translate-y-2 group overflow-hidden">
-                    <div class="h-48 overflow-hidden relative">
-                        <img src="img/diploma-bolsa.png" alt="Diploma Bolsa de Mérito Eniac" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
-                        <div class="absolute bottom-4 left-4 text-white flex items-center gap-2">
-                            <i class="fas fa-graduation-cap text-yellow-400 text-xl"></i>
-                            <span class="font-bold text-sm uppercase tracking-wide">Mérito Acadêmico</span>
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h4 class="text-xl font-bold text-brand-primary dark:text-white mb-2">Bolsa Integral (100%)</h4>
-                        <p class="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">Centro Universitário Eniac (2026)</p>
-                        <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
-                            Bolsa de Pós-Graduação concedida por excelência técnica e impacto social no desenvolvimento do projeto Nephrodiag.
-                        </p>
-                    </div>
-                </div>
+            <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold text-brand-primary dark:text-white leading-tight mb-4">
+                IA Simbólica Explicável para Triagem Renal no SUS
+            </h1>
 
-                <div class="bg-gray-50 dark:bg-brand-cardDark rounded-xl border-l-8 border-yellow-400 shadow-md hover:shadow-xl transition hover:-translate-y-2 group flex flex-col justify-center p-8">
-                    <div class="flex items-start gap-4">
-                        <div class="bg-yellow-100 p-3 rounded-full text-yellow-600 group-hover:bg-yellow-400 group-hover:text-white transition shrink-0">
-                             <i class="fas fa-trophy text-2xl"></i>
-                        </div>
-                        <div>
-                            <h4 class="text-xl font-bold text-brand-primary dark:text-white mb-2">Melhor TCC de Sistemas de Informação</h4>
-                            <p class="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-2">1º Lugar • 2025</p>
-                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
-                                Projeto: <strong>Nephrodiag</strong> (IA Aplicada à Nefrologia). Reconhecimento máximo da banca acadêmica.
-                            </p>
-                        </div>
-                    </div>
-                </div>
+            <h2 class="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-6 font-light">
+                Kalluan Cley Fiuza • Founder & Arquiteto de Sistemas Especialistas
+            </h2>
 
-            </div>
-        </div>
-    </section>
-
-    <section class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors border-t border-gray-100 dark:border-gray-800" id="projetos">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <h3 class="text-3xl font-bold text-gray-800 dark:text-white">Portfólio & Soluções</h3>
-                <p class="text-gray-500 dark:text-gray-400 mt-2">Tecnologias Proprietárias & Sistemas Especialistas</p>
-                <div class="w-16 h-1 bg-[#003366] dark:bg-brand-detail mx-auto mt-4 rounded"></div>
-            </div>
-
-            <div class="bg-[#003366] dark:bg-blue-900 rounded-3xl overflow-hidden shadow-2xl text-white mb-20 border border-gray-700 relative hover-lift">
-                <div class="absolute top-0 right-0 bg-yellow-500 text-gray-900 font-bold px-4 py-1 rounded-bl-lg z-20 shadow-lg">
-                    <i class="fas fa-star"></i> Premiado
-                </div>
-
-                <div class="flex flex-col md:flex-row">
-                    <div class="p-10 md:w-1/2 flex flex-col justify-center">
-                        <div class="flex items-center gap-3 mb-4">
-                            <span class="bg-[#40E0D0] text-[#003366] text-xs font-bold px-2 py-1 rounded">XAI (IA Explicável)</span>
-                            <span class="bg-blue-800 text-xs font-bold px-2 py-1 rounded text-white">PYTHON</span>
-                        </div>
-                        
-                        <div class="bg-white/95 p-2 rounded-xl inline-block mb-6 self-start">
-                            <img src="img/Nephrodiag-padrao-logo.png" alt="NephroDiag Logo Oficial" class="h-16 md:h-20 w-auto object-contain">
-                        </div>
-                        
-                        <div class="mb-6 bg-black/20 p-4 rounded-lg border border-white/20 text-sm space-y-2">
-                            <div class="flex items-start gap-2">
-                                <i class="fas fa-check-circle text-[#40E0D0] mt-1"></i>
-                                <div>
-                                    <span class="font-bold text-[#40E0D0]">Software Registrado no INPI:</span> <br>
-                                    <span title="Certificado de Registro de Programa de Computador Emitido em 27/01/2026" class="tooltip-trigger hover:text-white/80 transition">
-                                        Processo BR 51 2026 000392-0
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <p class="text-gray-300 mb-6 leading-relaxed">
-                            Sistema especialista para Windows/Linux. Utiliza a biblioteca <strong>Experta</strong> para fornecer diagnósticos baseados em regras ("Caixa Branca").
-                        </p>
-                        
-                        <div class="flex flex-wrap gap-3">
-                            <a href="https://github.com/kalluancartoon/sistema-especialista-nephrodiag" target="_blank" class="border border-gray-400 px-5 py-2 rounded-lg font-bold hover:border-white hover:text-white transition text-gray-300 text-sm flex items-center">
-                                <i class="fab fa-github mr-2"></i> Código Fonte
-                            </a>
-                        </div>
-                    </div>
-                    <div class="md:w-1/2 bg-gray-800 flex items-center justify-center p-0 md:p-6 overflow-hidden">
-                        <img src="img/print-nephrodiag.png" alt="Interface do NephroDiag" class="w-full h-auto object-cover md:rounded-lg shadow-lg opacity-90 hover:opacity-100 transition">
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid md:grid-cols-3 gap-8">
-                
-                <div class="bg-white dark:bg-brand-cardDark rounded-xl shadow-lg border-t-8 border-purple-600 border-x border-b border-gray-100 dark:border-gray-700 overflow-hidden hover:shadow-2xl transition group relative flex flex-col">
-                    <div class="absolute top-4 right-4 bg-purple-100 dark:bg-purple-900 text-purple-700 dark:text-purple-200 text-xs font-bold px-2 py-1 rounded z-10 shadow">
-                        INPI 512026000822-0
-                    </div>
-                    
-                    <div class="h-48 bg-white border-b border-gray-100 dark:border-gray-700 p-4 flex items-center justify-center overflow-hidden">
-                        <img src="img/Ikin-expert-logo.png" alt="Ikin-Expert Logo" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
-                    </div>
-
-                    <div class="p-6 flex-grow">
-                        <h4 class="font-bold text-xl mb-2 dark:text-white">Ikin-Expert™ (Lib)</h4>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
-                            Biblioteca Python criada por mim para construção de Sistemas Especialistas e Motores de Inferência.
-                        </p>
-                        <div class="flex items-center gap-2 mb-4 text-xs font-bold text-purple-600 dark:text-purple-400">
-                            <i class="fas fa-check-circle"></i> Registro de Software (06/02/2026)
-                        </div>
-                        <div class="flex gap-2 mt-auto">
-                             <a href="https://pypi.org/project/ikin-expert/" target="_blank" class="flex-1 bg-purple-600 text-white py-2 rounded font-bold text-sm text-center hover:bg-purple-700">
-                                <i class="fab fa-python mr-1"></i> PyPI
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-white dark:bg-brand-cardDark rounded-xl shadow-lg border border-gray-100 dark:border-gray-700 overflow-hidden hover:shadow-2xl transition group relative flex flex-col">
-                    <div class="absolute top-4 right-4 bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-600 text-xs font-bold px-2 py-1 rounded border border-yellow-200 dark:border-yellow-700 z-10 shadow">
-                        Em Construção 🚧
-                    </div>
-                    
-                    <div class="h-48 bg-white border-b border-gray-100 dark:border-gray-700 p-4 flex items-center justify-center overflow-hidden relative">
-                        <img src="img/NephroIA-logo.png" alt="NephroIA Logo" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
-                    </div>
-
-                    <div class="p-6 flex-grow">
-                        <h4 class="font-bold text-xl mb-2 dark:text-white">NephroIA™ (Web)</h4>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
-                            Evolução do NephroDiag para a Nuvem. Foco em leitura automática de exames (OCR).
-                        </p>
-                    </div>
-                </div>
-
-                <div class="bg-white dark:bg-brand-cardDark rounded-xl shadow-lg border border-gray-100 dark:border-gray-700 overflow-hidden hover:shadow-2xl transition group flex flex-col">
-                    
-                    <div class="h-48 bg-white border-b border-gray-100 dark:border-gray-700 p-4 flex items-center justify-center overflow-hidden">
-                        <img src="img/game-capa.png" alt="Gamificação Capa" class="w-full h-full object-contain group-hover:scale-105 transition duration-500">
-                    </div>
-
-                    <div class="p-6 flex-grow flex flex-col">
-                        <h4 class="font-bold text-xl mb-2 dark:text-white">Gamificação na Saúde</h4>
-                        <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
-                            Jogo educativo em Construct para ensinar crianças sobre alimentação saudável.
-                        </p>
-                        <a href="https://www.construct.net/en/free-online-games/profile/kalluan-cartoon-1626933" target="_blank" class="block w-full bg-[#1E4D2B] text-white py-2 rounded font-bold text-sm text-center hover:bg-green-800 mt-auto">
-                            Jogar
-                        </a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section class="py-20 bg-white dark:bg-brand-dark transition-colors border-t border-gray-100 dark:border-gray-800" id="pesquisa">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-16">
-                <span class="text-brand-detail font-bold tracking-widest uppercase text-sm">Pesquisa e Desenvolvimento</span>
-                <h3 class="text-3xl font-bold text-gray-800 dark:text-white mt-2">Produção Científica</h3>
-                <p class="text-gray-500 dark:text-gray-400 mt-2">Pesquisa Aplicada e Validação Acadêmica</p>
-                <div class="w-16 h-1 bg-[#003366] dark:bg-brand-detail mx-auto mt-4 rounded"></div>
-            </div>
-
-            <div class="max-w-4xl mx-auto space-y-6">
-                
-                <div class="bg-gray-50 dark:bg-brand-cardDark p-8 rounded-xl shadow-md border-l-4 border-[#003366] dark:border-blue-400 hover:shadow-xl transition group hover-lift">
-                    <div class="flex flex-col sm:flex-row items-start gap-4">
-                        <div class="bg-blue-100 dark:bg-blue-900/30 p-4 rounded-full text-[#003366] dark:text-blue-400 shrink-0">
-                            <i class="fas fa-microscope text-2xl"></i>
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2 mb-3">
-                                <span class="bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 text-xs font-bold px-2 py-1 rounded border border-red-200 dark:border-red-800">HC-USP</span>
-                                <span class="bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-400 text-xs font-bold px-2 py-1 rounded border border-yellow-200 dark:border-yellow-800">Qualis A (Alvo)</span>
-                                <span class="text-xs text-gray-500 dark:text-gray-400 font-semibold ml-2"><i class="fas fa-spinner fa-spin mr-1"></i> Em Validação Clínica</span>
-                            </div>
-                            <h4 class="text-xl font-bold text-brand-primary dark:text-white mb-2 group-hover:text-brand-detail transition">
-                                Impacto de Sistemas Neuro-Simbólicos no Diagnóstico Precoce da Síndrome Nefrótica
-                            </h4>
-                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
-                                Pesquisa desenvolvida visando colaboração com o <strong>Hospital das Clínicas (HC-USP)</strong>. O estudo avalia a precisão dos sistemas especialistas em Nefrologia utilizando Inteligência Artificial Explicável (XAI) comparado a métodos diagnósticos tradicionais no SUS.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="bg-gray-50 dark:bg-brand-cardDark p-8 rounded-xl shadow-md border-l-4 border-brand-detail hover:shadow-xl transition group hover-lift">
-                    <div class="flex flex-col sm:flex-row items-start gap-4">
-                        <div class="bg-teal-50 dark:bg-teal-900/30 p-4 rounded-full text-brand-detail shrink-0">
-                            <i class="fas fa-book-open text-2xl"></i>
-                        </div>
-                        <div>
-                            <div class="flex flex-wrap items-center gap-2 mb-3">
-                                <span class="bg-red-100 dark:bg-red-900/30 text-red-700 dark:text-red-400 text-xs font-bold px-2 py-1 rounded border border-red-200 dark:border-red-800">ENIAC</span>
-                                <span class="bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-400 text-xs font-bold px-2 py-1 rounded border border-yellow-200 dark:border-yellow-800">Qualis A (Alvo)</span>
-                                <span class="text-xs text-gray-500 dark:text-gray-400 font-semibold ml-2"><i class="fas fa-spinner fa-spin mr-1"></i> Em Validação </span>
-                            </div>
-                            <h4 class="text-xl font-bold text-brand-primary dark:text-white mb-2 group-hover:text-brand-detail transition">
-                                A Importância da IA Explicável (XAI) no Diagnóstico Médico
-                            </h4>
-                            <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
-                                Artigo científico detalhando como algoritmos de "Caixa Branca" (utilizados no desenvolvimento do NephroDiag) podem aumentar a confiança da equipe médica na aplicação da Inteligência Artificial, garantindo rastreabilidade ética nos laudos.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section class="py-20 bg-[#003366] text-white relative overflow-hidden transition-colors" id="identidade">
-        <div class="absolute inset-0 opacity-5 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
-        
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="text-center mb-16">
-                <span class="text-[#40E0D0] font-bold tracking-widest uppercase text-sm">Identidade Corporativa</span>
-                <h3 class="text-4xl font-bold mt-2">Kalluan Cartoon</h3>
-                <p class="text-xl italic text-blue-200 mt-4 font-light">
-                    "Desenhando novas possibilidades de viver saudável e feliz."
-                </p>
-            </div>
-
-            <div class="flex flex-col md:flex-row gap-12 items-start mb-16">
-                <div class="w-full md:w-1/2">
-                    <h4 class="text-2xl font-bold mb-4 border-l-4 border-[#1E4D2B] pl-4">A Nossa História</h4>
-                    <p class="text-blue-100 leading-relaxed text-lg">
-                        O nome <strong>Kalluan Cartoon</strong> nasce da união entre a identidade do criador e o propósito da criação. Acreditamos que programar é a forma moderna de desenhar realidades. Não escrevemos apenas linhas de código; desenhamos ferramentas inovadoras que permitem a médicos e pacientes visualizarem um futuro com mais saúde, precisão e bem-estar.
-                    </p>
-                </div>
-                <div class="w-full md:w-1/2 grid gap-6">
-                    <div class="bg-blue-800/50 p-6 rounded-lg border border-blue-700 hover:bg-blue-800 transition">
-                        <h5 class="font-bold text-[#40E0D0] mb-2"><i class="fas fa-bullseye mr-2"></i> Missão</h5>
-                        <p class="text-sm text-blue-100">Transformar diagnósticos complexos em soluções acessíveis e humanas, unindo a precisão da ciência à clareza do design.</p>
-                    </div>
-                    <div class="bg-blue-800/50 p-6 rounded-lg border border-blue-700 hover:bg-blue-800 transition">
-                        <h5 class="font-bold text-blue-300 mb-2"><i class="fas fa-eye mr-2"></i> Visão</h5>
-                        <p class="text-sm text-blue-100">Ser referência em HealthTech no desenvolvimento de Sistemas Especialistas, onde a tecnologia antecipa diagnósticos e garante qualidade de vida.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-                <div class="text-center p-6 hover:bg-blue-800 rounded-xl transition">
-                    <i class="fas fa-heart text-4xl text-[#40E0D0] mb-4"></i>
-                    <h5 class="font-bold text-lg mb-2">Traço Humano</h5>
-                    <p class="text-xs text-blue-200">A tecnologia serve às pessoas. O foco é sempre o paciente.</p>
-                </div>
-                <div class="text-center p-6 hover:bg-blue-800 rounded-xl transition">
-                    <i class="fas fa-lightbulb text-4xl text-yellow-400 mb-4"></i>
-                    <h5 class="font-bold text-lg mb-2">Inovação Desenhada</h5>
-                    <p class="text-xs text-blue-200">Criatividade para resolver problemas antigos da medicina.</p>
-                </div>
-                <div class="text-center p-6 hover:bg-blue-800 rounded-xl transition">
-                    <i class="fas fa-cogs text-4xl text-blue-400 mb-4"></i>
-                    <h5 class="font-bold text-lg mb-2">Precisão Técnica</h5>
-                    <p class="text-xs text-blue-200">Rigor científico, dados validados e proteção intelectual (INPI).</p>
-                </div>
-                <div class="text-center p-6 hover:bg-blue-800 rounded-xl transition">
-                    <i class="fas fa-smile text-4xl text-[#1E4D2B] mb-4"></i>
-                    <h5 class="font-bold text-lg mb-2">Felicidade Funcional</h5>
-                    <p class="text-xs text-blue-200">Sistemas que promovem saúde e felicidade.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer class="bg-gray-900 text-white py-12 border-t border-gray-800 transition-colors">
-        <div class="container mx-auto px-6 text-center">
-            
-            <div class="mb-6">
-                <img src="img/logo-full-vertical.png" alt="Kalluan Cartoon" class="h-24 mx-auto object-contain bg-white/10 rounded-lg p-2">
-            </div>
-
-            <h2 class="text-2xl font-bold mb-4">Kalluan Fiuza</h2>
-            <p class="text-gray-400 mb-8 max-w-lg mx-auto">
-                Pronto para colaborar com o <strong>InovaHC</strong>, <strong>Einstein</strong> e grandes centros de pesquisa em saúde.
+            <p class="text-gray-600 dark:text-gray-300 mb-6 text-base md:text-lg max-w-xl mx-auto md:mx-0 leading-relaxed">
+                Arquitetura determinística <strong>"Caixa Branca" (XAI)</strong> e <strong>Green Software</strong> para apoiar a triagem presuntiva da Síndrome Nefrótica na Atenção Primária à Saúde, auditável, leve e operável em hardware legado.
             </p>
-            
-            <div class="flex justify-center gap-8 mb-8 items-center">
-                <a href="https://www.linkedin.com/in/kalluan-c-fiuza-b5a17b221/" target="_blank" class="text-3xl text-gray-400 hover:text-blue-500 transition transform hover:scale-110" title="LinkedIn">
+
+            <!-- Selos Verificáveis INPI -->
+            <div class="flex flex-wrap justify-center md:justify-start gap-3 mb-8 animate-fade-in-up">
+                <div class="group relative flex items-center gap-2 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 px-3 py-1.5 rounded-full transition hover:scale-105 cursor-help">
+                    <i class="fas fa-certificate text-green-600 dark:text-green-400"></i>
+                    <span class="text-xs font-bold text-green-800 dark:text-green-300">INPI: BR 51 2026 000392-0</span>
+                    <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-52 bg-gray-900 text-white text-xs rounded p-2 opacity-0 group-hover:opacity-100 transition pointer-events-none text-center shadow-xl z-50">
+                        Software Registrado no INPI<br><span class="text-gray-400">Nephrodiag™</span>
+                    </div>
+                </div>
+
+                <div class="group relative flex items-center gap-2 bg-purple-50 dark:bg-purple-900/20 border border-purple-200 dark:border-purple-800 px-3 py-1.5 rounded-full transition hover:scale-105 cursor-help">
+                    <i class="fas fa-code text-purple-600 dark:text-purple-400"></i>
+                    <span class="text-xs font-bold text-purple-800 dark:text-purple-300">INPI: BR 51 2026 000822-0</span>
+                    <div class="absolute bottom-full left-1/2 -translate-x-1/2 mb-2 w-52 bg-gray-900 text-white text-xs rounded p-2 opacity-0 group-hover:opacity-100 transition pointer-events-none text-center shadow-xl z-50">
+                        Biblioteca Open-Source Registrada<br><span class="text-gray-400">Ikin-Expert™</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botões Principais com Logo Oficial do Lattes -->
+            <div class="flex flex-col sm:flex-row items-center gap-3 justify-center md:justify-start flex-wrap">
+                <a href="tecnologia.html" class="bg-[#003366] text-white px-6 py-3 rounded-lg font-semibold hover:bg-[#002244] transition shadow-lg text-center border border-[#003366] dark:border-blue-400">
+                    Explorar Tecnologia
+                </a>
+
+                <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" rel="noopener noreferrer" class="bg-[#295595] text-white px-5 py-3 rounded-lg font-semibold hover:bg-[#1a3a6e] transition shadow-lg flex items-center justify-center gap-2.5 border border-[#295595]" title="Currículo Lattes (CNPq)">
+                    <svg width="22" height="22" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M35.5 6C24.2 14.5 18 26.8 18 38.5C18 48.7 25.4 56 34.8 56C43.2 56 49.5 49.8 49.5 41.8C49.5 34.4 44.1 28.6 36.8 28.6C31.4 28.6 27.2 32.3 27.2 37.3C27.2 41.3 30.1 44.3 34 44.3C36.8 44.3 39 42.3 39 39.6C39 37.5 37.4 35.9 35.4 35.9C33.9 35.9 32.7 37 32.7 38.4C32.7 39.2 33.2 39.9 33.9 40.2C32.2 40.3 30.8 38.9 30.8 37C30.8 34.2 33.3 32 36.4 32C40.7 32 44 35.5 44 40.2C44 45.9 39.4 50.2 33.6 50.2C26.7 50.2 21.8 44.6 21.8 37.1C21.8 26.9 27.4 15.8 35.5 6Z" fill="#FFFFFF"/>
+                        <path d="M27 11C17.8 18.8 13 28.9 13 38.8C13 49.5 20.6 57.5 30.6 58C22.4 55.6 17.2 48.2 17.2 38.8C17.2 28.9 21.4 19.2 27 11Z" fill="#7DD3FC"/>
+                    </svg>
+                    Lattes
+                </a>
+
+                <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" rel="noopener noreferrer" class="bg-brand-orcid text-white px-5 py-3 rounded-lg font-semibold hover:opacity-90 transition shadow-lg flex items-center justify-center gap-2 border border-brand-orcid" title="ORCID">
+                    <i class="fab fa-orcid text-xl"></i> ORCID
+                </a>
+
+                <a href="https://www.linkedin.com/in/kalluan-c-fiuza-b5a17b221/" target="_blank" rel="noopener noreferrer" class="text-[#003366] dark:text-white text-4xl hover:scale-110 transition ml-1" title="LinkedIn">
                     <i class="fab fa-linkedin"></i>
                 </a>
-                
-                <a href="https://github.com/kalluancartoon" target="_blank" class="text-3xl text-gray-400 hover:text-white transition transform hover:scale-110" title="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                
-                <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" class="text-3xl text-gray-400 hover:text-[#295595] transition transform hover:scale-110" title="Currículo Lattes">
-                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: inline-block;">
-                        <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2ZM16 18H8V16H16V18ZM16 14H8V12H16V14ZM13 9V3.5L18.5 9H13Z" fill="currentColor"/>
-                    </svg>
-                </a>
-                
-                <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" class="text-3xl text-gray-400 hover:text-[#A6CE39] transition transform hover:scale-110" title="ORCID">
-                    <i class="fab fa-orcid"></i>
-                </a>
-
-                <a href="mailto:fiuza@kalluancartoon.com.br" class="text-3xl text-gray-400 hover:text-red-500 transition transform hover:scale-110" title="E-mail">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-            
-            <div class="text-sm text-gray-600 border-t border-gray-800 pt-8">
-                <p class="mb-2 text-gray-400 font-medium tracking-wide">Startup em processo de incubação e validação clínica. 🚀</p>
-                <p>Marca em Processo de Registro no INPI (Processo: 942557859). &copy; 2026 Kalluan Cartoon. Todos os direitos reservados.</p>
             </div>
         </div>
-    </footer>
 
-    <script>
-        const themeToggleBtn = document.getElementById('theme-toggle');
-        
-        if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-            document.documentElement.classList.add('dark');
-        } else {
-            document.documentElement.classList.remove('dark');
-        }
+        <div class="w-full md:w-1/2 flex justify-center relative">
+            <div class="absolute inset-0 bg-gradient-to-tr from-blue-200 to-green-200 rounded-full blur-3xl opacity-30"></div>
+            <img src="img/perfil-trofeu.jpg" alt="Kalluan Cley Fiuza com troféu de Melhor TCC 2025" class="relative z-10 rounded-2xl shadow-2xl w-4/5 md:w-3/4 border-4 border-white dark:border-gray-700 object-cover">
+        </div>
+    </div>
+</header>
 
-        themeToggleBtn.addEventListener('click', function() {
-            if (document.documentElement.classList.contains('dark')) {
-                document.documentElement.classList.remove('dark');
-                localStorage.theme = 'light';
-            } else {
-                document.documentElement.classList.add('dark');
-                localStorage.theme = 'dark';
-            }
-        });
-    </script>
+<!-- Painel de 4 Indicadores Verificáveis -->
+<section class="py-12 bg-gray-100 dark:bg-gray-900/80 border-y border-gray-200 dark:border-gray-800" aria-label="Indicadores Verificáveis">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-l-4 border-[#003366]">
+                <p class="text-xs uppercase font-bold text-gray-500 dark:text-gray-400">Propriedade Intelectual</p>
+                <h3 class="text-2xl font-bold text-brand-primary dark:text-white mt-1">2 Softwares INPI</h3>
+                <p class="text-xs text-gray-600 dark:text-gray-300 mt-1">BR 51 2026 000392-0 & 000822-0</p>
+            </div>
+
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-l-4 border-purple-600">
+                <p class="text-xs uppercase font-bold text-gray-500 dark:text-gray-400">Estresse & Hardware Legado</p>
+                <h3 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mt-1">20h18min • 4,5% RAM</h3>
+                <p class="text-xs text-gray-600 dark:text-gray-300 mt-1">250.000 intersecções no Ikin-Expert™</p>
+            </div>
+
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-l-4 border-yellow-500">
+                <p class="text-xs uppercase font-bold text-gray-500 dark:text-gray-400">Mérito Acadêmico</p>
+                <h3 class="text-2xl font-bold text-brand-primary dark:text-white mt-1">1º Lugar TCC 2025</h3>
+                <p class="text-xs text-gray-600 dark:text-gray-300 mt-1">Bolsa Integral 100% Pós-Graduação ENIAC</p>
+            </div>
+
+            <div class="bg-white dark:bg-brand-cardDark p-6 rounded-xl shadow border-l-4 border-brand-accent">
+                <p class="text-xs uppercase font-bold text-gray-500 dark:text-gray-400">Eficiência Computacional</p>
+                <h3 class="text-2xl font-bold text-brand-accent dark:text-green-400 mt-1">Green Software</h3>
+                <p class="text-xs text-gray-600 dark:text-gray-300 mt-1">Certificação GSF & Zero Frameworks Pesados</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Cards Executivos dos Ativos Consolidados -->
+<section class="py-20 bg-gray-50 dark:bg-gray-900 transition-colors" id="ativos">
+    <div class="container mx-auto px-6">
+        <div class="text-center mb-14">
+            <span class="text-brand-detail font-bold tracking-widest uppercase text-xs">Estratégia Open Core</span>
+            <h2 class="text-3xl font-bold text-gray-800 dark:text-white mt-2">Ativos de Tecnologia Registrados</h2>
+            <div class="w-16 h-1 bg-[#003366] dark:bg-brand-detail mx-auto mt-3 rounded"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-16">
+            <!-- Card Nephrodiag™ -->
+            <article class="bg-[#003366] dark:bg-blue-950 text-white rounded-2xl p-8 shadow-xl border border-blue-800 flex flex-col justify-between hover-lift">
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                        <span class="bg-[#40E0D0] text-[#003366] text-xs font-bold px-3 py-1 rounded">XAI • IA-Simbólica</span>
+                        <span class="text-xs font-mono bg-black/30 px-3 py-1 rounded text-blue-200">INPI: BR 51 2026 000392-0</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl inline-block mb-6">
+                        <img src="img/Nephrodiag-padrao-logo.png" alt="Logotipo Oficial Nephrodiag™" loading="lazy" class="h-14 w-auto object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3">Nephrodiag™</h3>
+                    <p class="text-blue-100 text-sm leading-relaxed mb-6">
+                        Sistema especialista desktop (Windows/Linux) voltado ao apoio à triagem presuntiva da Síndrome Nefrótica na Atenção Primária (SUS/UBS), com rastreabilidade completa das regras clínicas disparadas.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-3 pt-4 border-t border-blue-800">
+                    <a href="tecnologia.html#nephrodiag" class="bg-[#40E0D0] text-[#003366] px-5 py-2.5 rounded-lg font-bold text-sm hover:opacity-90 transition">
+                        Ficha Técnica & PI
+                    </a>
+                    <a href="publicacoes.html" class="border border-blue-300 text-white px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-blue-800 transition">
+                        Evidência Científica
+                    </a>
+                </div>
+            </article>
+
+            <!-- Card Ikin-Expert™ -->
+            <article class="bg-white dark:bg-brand-cardDark rounded-2xl p-8 shadow-xl border-t-8 border-purple-600 border-x border-b border-gray-200 dark:border-gray-700 flex flex-col justify-between hover-lift">
+                <div>
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+                        <span class="bg-purple-100 dark:bg-purple-900/40 text-purple-700 dark:text-purple-300 text-xs font-bold px-3 py-1 rounded">Open Source • PyPI</span>
+                        <span class="text-xs font-mono bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded text-gray-600 dark:text-gray-300">INPI: BR 51 2026 000822-0</span>
+                    </div>
+                    <div class="bg-white p-3 rounded-xl border border-gray-100 inline-block mb-6">
+                        <img src="img/Ikin-expert-logo.png" alt="Logotipo Oficial Ikin-Expert™" loading="lazy" class="h-14 w-auto object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-900 dark:text-white mb-3">Ikin-Expert™</h3>
+                    <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed mb-6">
+                        Motor de inferência simbólica determinístico em Python baseado no algoritmo Rete otimizado com indexação Hash-Join e validação Pydantic V2, projetado para alta eficiência em hardware legado.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-3 pt-4 border-t border-gray-200 dark:border-gray-700">
+                    <a href="https://pypi.org/project/ikin-expert/" target="_blank" rel="noopener noreferrer" class="bg-purple-600 text-white px-5 py-2.5 rounded-lg font-bold text-sm hover:bg-purple-700 transition">
+                        <i class="fab fa-python mr-1"></i> Instalar no PyPI
+                    </a>
+                    <a href="tecnologia.html#ikin-expert" class="border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-200 px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-gray-100 dark:hover:bg-gray-800 transition">
+                        Ver Benchmarks
+                    </a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Apresentação Executiva & Educação em Saúde -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center bg-white dark:bg-brand-cardDark p-8 rounded-2xl shadow-lg border border-gray-200 dark:border-gray-700">
+            <div class="rounded-xl overflow-hidden shadow-lg border-2 border-gray-200 dark:border-gray-700 bg-black aspect-video">
+                <iframe class="w-full h-full" src="https://www.youtube.com/embed/V34Ef9st1j8" title="Apresentação Institucional Nephrodiag™" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <div class="space-y-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-accent dark:text-green-400">Impacto Social & Apoio á Decisão</span>
+                <h3 class="text-2xl font-bold text-brand-primary dark:text-white">Da Evidência Clínica à Engenharia Aplicada</h3>
+                <p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+                    A Kalluan Cartoon™ desenvolve sistemas especialistas auditáveis para apoiar profissionais da Atenção Primária na identificação precoce de sinais clínicos da Síndrome Nefrótica, unindo diretrizes médicas validadas à Inteligência Artificial Simbólica.
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="sobre.html" class="bg-brand-accent text-white px-5 py-2.5 rounded-lg font-semibold text-sm hover:opacity-90 transition">
+                        Conhecer Trajetória & Governança
+                    </a>
+                    <a href="https://www.construct.net/en/free-online-games/profile/kalluan-cartoon-1626933" target="_blank" rel="noopener noreferrer" class="border border-brand-accent text-brand-accent dark:text-green-400 dark:border-green-400 px-5 py-2.5 rounded-lg font-semibold text-sm hover:bg-green-50 dark:hover:bg-gray-800 transition">
+                        Explorar Arquitetura & PI
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé Global Obrigatório (Com fundo claro no logo vertical para contraste no Dark Mode) -->
+<footer class="bg-gray-900 text-white py-14 border-t border-gray-800">
+    <div class="container mx-auto px-6 text-center">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-8 mb-8">
+            <div class="bg-white/95 p-3 rounded-2xl shadow-lg inline-flex items-center justify-center">
+                <img src="img/logo-full-vertical.png" alt="Kalluan Cartoon™" loading="lazy" class="h-24 w-auto object-contain">
+            </div>
+
+            <a href="https://badges.greensoftware.foundation/awards/7433f46e-7a02-4a8b-8153-ca174ad38ff0" target="_blank" rel="noopener noreferrer" class="inline-block hover:scale-105 transition" title="Verificar Certificação Green Software Practitioner (GSF)">
+                <img src="img/green-software-practitioner-badge.png" alt="Certificação Verificável Green Software Practitioner" loading="lazy" class="h-24 w-auto object-contain rounded-2xl shadow-lg border border-gray-700">
+            </a>
+        </div>
+
+        <h2 class="text-xl font-bold text-white mb-1">Kalluan Cley Fiuza</h2>
+        <p class="text-base font-semibold text-[#40E0D0] tracking-wide mb-3">Kalluan Cartoon™</p>
+        <p class="text-gray-400 text-sm mb-8 max-w-xl mx-auto">
+            Pesquisa, Desenvolvimento e Governança em HealthTech, Inteligência Artificial Simbólica Explicável (XAI) & Green Software.
+        </p>
+
+        <div class="flex justify-center gap-7 mb-8 items-center flex-wrap">
+            <a href="https://www.linkedin.com/in/kalluan-c-fiuza-b5a17b221/" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-blue-400 transition transform hover:scale-110" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/kalluancartoon" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-white transition transform hover:scale-110" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+
+            <a href="http://lattes.cnpq.br/7267245059752858" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-[#38BDF8] transition transform hover:scale-110 inline-flex items-center" title="Currículo Lattes (CNPq)">
+                <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Currículo Lattes CNPq">
+                    <path d="M35.5 6C24.2 14.5 18 26.8 18 38.5C18 48.7 25.4 56 34.8 56C43.2 56 49.5 49.8 49.5 41.8C49.5 34.4 44.1 28.6 36.8 28.6C31.4 28.6 27.2 32.3 27.2 37.3C27.2 41.3 30.1 44.3 34 44.3C36.8 44.3 39 42.3 39 39.6C39 37.5 37.4 35.9 35.4 35.9C33.9 35.9 32.7 37 32.7 38.4C32.7 39.2 33.2 39.9 33.9 40.2C32.2 40.3 30.8 38.9 30.8 37C30.8 34.2 33.3 32 36.4 32C40.7 32 44 35.5 44 40.2C44 45.9 39.4 50.2 33.6 50.2C26.7 50.2 21.8 44.6 21.8 37.1C21.8 26.9 27.4 15.8 35.5 6Z" fill="currentColor"/>
+                    <path d="M27 11C17.8 18.8 13 28.9 13 38.8C13 49.5 20.6 57.5 30.6 58C22.4 55.6 17.2 48.2 17.2 38.8C17.2 28.9 21.4 19.2 27 11Z" fill="#38BDF8"/>
+                </svg>
+            </a>
+
+            <a href="https://orcid.org/0009-0005-2693-6477" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-[#A6CE39] transition transform hover:scale-110" title="ORCID">
+                <i class="fab fa-orcid"></i>
+            </a>
+
+            <a href="https://pypi.org/project/ikin-expert/" target="_blank" rel="noopener noreferrer" class="text-2xl text-gray-400 hover:text-purple-400 transition transform hover:scale-110" title="PyPI (Ikin-Expert™)">
+                <i class="fab fa-python"></i>
+            </a>
+
+            <a href="mailto:fiuza@kalluancartoon.com.br" class="text-2xl text-gray-400 hover:text-red-400 transition transform hover:scale-110" title="E-mail Institucional">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+
+        <div class="text-xs text-gray-400 border-t border-gray-800 pt-6 space-y-2">
+            <p>Softwares Registrados no INPI: <strong>Nephrodiag™ (BR 51 2026 000392-0)</strong> e <strong>Ikin-Expert™ (BR 51 2026 000822-0)</strong>.</p>
+            <p>Portal estruturado em conformidade com <strong>ISO/IEC 25010</strong>, <strong>COBIT 2019</strong>, <strong>LGPD (Lei nº 13.709/2018)</strong> e <strong>Green Software Foundation</strong>.</p>
+            <p class="text-gray-500 pt-2">&copy; <span id="current-year">2026</span> Kalluan Cartoon™. Todos os direitos reservados.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js" defer></script>
 </body>
 </html>
