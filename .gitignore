@@ -1,0 +1,6 @@
+# Configurações locais da IDE (JetBrains WebStorm)
+.idea/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
